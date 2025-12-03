@@ -1,0 +1,11 @@
+{
+  "Transformer_Regression": {
+    "test_loss": 0.00449248356744647,
+    "test_mae": 0.052072081714868546,
+    "test_mse": 0.00449248356744647,
+    "test_r2": 0.995732894317394,
+    "model_path": "d:\\python-learn\\深度学习综合应用系统\\models\\nonlinear\\saved_models\\transformer_regression_model.keras",
+    "plot_path": "d:\\python-learn\\深度学习综合应用系统\\models\\nonlinear\\training_plots\\Transformer_Regression_training.png",
+    "parameters": 183555
+  }
+}

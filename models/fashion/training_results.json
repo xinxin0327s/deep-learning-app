@@ -1,0 +1,64 @@
+{
+  "EfficientNetV2B0_Finetune": {
+    "name": "EfficientNetV2B0_Finetune",
+    "test_accuracy": 0.9258000254631042,
+    "test_loss": 0.20490998029708862,
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\training_plots\\EfficientNetV2B0_Finetune_training.png",
+    "parameters": 6338842,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\saved_models\\efficientnetv2b0_finetune_model.keras",
+    "data_stats": {
+      "train_samples": 49998,
+      "val_samples": 10002,
+      "test_samples": 10000,
+      "image_size": [
+        224,
+        224
+      ],
+      "num_classes": 10
+    }
+  },
+  "DenseNet121_Transfer": {
+    "name": "DenseNet121_Transfer",
+    "test_accuracy": 0.920799970626831,
+    "test_loss": 0.21927908062934875,
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\training_plots\\DenseNet121_Transfer_training.png",
+    "parameters": 7274346,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\saved_models\\densenet121_transfer_model.keras",
+    "data_stats": {
+      "train_samples": 49998,
+      "val_samples": 10002,
+      "test_samples": 10000,
+      "image_size": [
+        224,
+        224
+      ],
+      "num_classes": 10
+    }
+  },
+  "MobileNetV2_Transfer": {
+    "name": "MobileNetV2_Transfer",
+    "test_accuracy": 0.9146000146865845,
+    "test_loss": 0.2448030710220337,
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\training_plots\\MobileNetV2_Transfer_training.png",
+    "parameters": 2510986,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\fashion\\saved_models\\mobilenetv2_transfer_model.keras",
+    "data_stats": {
+      "train_samples": 49998,
+      "val_samples": 10002,
+      "test_samples": 10000,
+      "image_size": [
+        224,
+        224
+      ],
+      "num_classes": 10
+    }
+  },
+  "best_model": {
+    "name": "EfficientNetV2B0_Finetune",
+    "accuracy": 0.9258000254631042
+  },
+  "best_by_accuracy": {
+    "name": "EfficientNetV2B0_Finetune",
+    "accuracy": 0.9258000254631042
+  }
+}

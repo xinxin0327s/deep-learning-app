@@ -1,0 +1,14 @@
+path: d:/python-learn/深度学习综合应用系统/data/autodrive/processed
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Car
+  1: Van
+  2: Truck
+  3: Pedestrian
+  4: Person_sitting
+  5: Cyclist
+  6: Tram
+  7: Misc

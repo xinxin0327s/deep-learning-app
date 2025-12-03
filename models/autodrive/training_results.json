@@ -1,0 +1,36 @@
+{
+  "latest_run": {
+    "model": "YOLOv8-n",
+    "epochs": 30,
+    "batch_size": 8,
+    "image_size": 640,
+    "save_dir": "D:\\python-learn\\深度学习综合应用系统\\models\\autodrive\\runs\\autodrive_yolo\\yolov8n_20251201_153917",
+    "best_weight": "D:\\python-learn\\深度学习综合应用系统\\models\\autodrive\\saved_models\\best_yolo_model.pt",
+    "metrics": {
+      "mAP50": 0.8447,
+      "mAP50-95": 0.6023,
+      "precision": 0.9032,
+      "recall": 0.7367,
+      "box_loss": 0.8383,
+      "cls_loss": 0.5120,
+      "obj_loss": 0.9298
+    }
+  },
+  "best_model": {
+    "model": "YOLOv8-n",
+    "epochs": 30,
+    "batch_size": 8,
+    "image_size": 640,
+    "save_dir": "D:\\python-learn\\深度学习综合应用系统\\models\\autodrive\\runs\\autodrive_yolo\\yolov8n_20251201_153917",
+    "best_weight": "D:\\python-learn\\深度学习综合应用系统\\models\\autodrive\\saved_models\\best_yolo_model.pt",
+    "metrics": {
+      "mAP50": 0.8447,
+      "mAP50-95": 0.6023,
+      "precision": 0.9032,
+      "recall": 0.7367,
+      "box_loss": 0.8383,
+      "cls_loss": 0.5120,
+      "obj_loss": 0.9298
+    }
+  }
+}

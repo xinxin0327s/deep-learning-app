@@ -1,0 +1,61 @@
+{
+  "total_images": 7481,
+  "splits": {
+    "train": {
+      "images": 5985,
+      "annotations": 32617,
+      "class_distribution": {
+        "Car": 23072,
+        "Van": 2354,
+        "Truck": 896,
+        "Pedestrian": 3591,
+        "Person_sitting": 192,
+        "Cyclist": 1321,
+        "Tram": 412,
+        "Misc": 779
+      }
+    },
+    "val": {
+      "images": 748,
+      "annotations": 4017,
+      "class_distribution": {
+        "Car": 2909,
+        "Van": 284,
+        "Truck": 105,
+        "Pedestrian": 430,
+        "Person_sitting": 17,
+        "Cyclist": 130,
+        "Tram": 56,
+        "Misc": 86
+      }
+    },
+    "test": {
+      "images": 748,
+      "annotations": 3936,
+      "class_distribution": {
+        "Car": 2761,
+        "Van": 276,
+        "Truck": 93,
+        "Pedestrian": 466,
+        "Person_sitting": 13,
+        "Cyclist": 176,
+        "Tram": 43,
+        "Misc": 108
+      }
+    }
+  },
+  "classes": [
+    "Car",
+    "Van",
+    "Truck",
+    "Pedestrian",
+    "Person_sitting",
+    "Cyclist",
+    "Tram",
+    "Misc"
+  ],
+  "config": {
+    "val_split": 0.1,
+    "test_split": 0.1
+  }
+}

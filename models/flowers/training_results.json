@@ -1,0 +1,31 @@
+{
+  "VGG16_Transfer": {
+    "test_accuracy": 0.9338654279708862,
+    "test_loss": 0.19909152388572693,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\saved_models\\vgg16_transfer_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\training_plots\\VGG16_Transfer_training.png",
+    "parameters": 14880581
+  },
+  "ResNet50_Transfer": {
+    "test_accuracy": 0.5267959237098694,
+    "test_loss": 1.2538233995437622,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\saved_models\\resnet50_transfer_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\training_plots\\ResNet50_Transfer_training.png",
+    "parameters": 24771461
+  },
+  "MobileNetV2_Finetune": {
+    "test_accuracy": 0.9920182228088379,
+    "test_loss": 0.0314972922205925,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\saved_models\\mobilenetv2_finetune_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\flowers\\training_plots\\MobileNetV2_Finetune_training.png",
+    "parameters": 2423109
+  },
+  "best_model": {
+    "name": "MobileNetV2_Finetune",
+    "accuracy": 0.9920182228088379
+  },
+  "best_by_accuracy": {
+    "name": "MobileNetV2_Finetune",
+    "accuracy": 0.9920182228088379
+  }
+}

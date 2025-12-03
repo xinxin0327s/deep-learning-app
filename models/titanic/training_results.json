@@ -1,0 +1,31 @@
+{
+  "Pretrained_MLP": {
+    "test_accuracy": 0.7318435907363892,
+    "test_loss": 0.8957073092460632,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\saved_models\\pretrained_mlp_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\training_plots\\Pretrained_MLP_training.png",
+    "parameters": 407937
+  },
+  "Autoencoder_Pretrained": {
+    "test_accuracy": 0.7206704020500183,
+    "test_loss": 0.5560027956962585,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\saved_models\\autoencoder_pretrained_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\training_plots\\Autoencoder_Pretrained_training.png",
+    "parameters": 1825
+  },
+  "Transformer_Pretrained": {
+    "test_accuracy": 0.8435754179954529,
+    "test_loss": 0.4318701922893524,
+    "model_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\saved_models\\transformer_pretrained_model.keras",
+    "plot_path": "D:\\python-learn\\深度学习综合应用系统\\models\\titanic\\training_plots\\Transformer_Pretrained_training.png",
+    "parameters": 17121
+  },
+  "best_model": {
+    "name": "Transformer_Pretrained",
+    "accuracy": 0.8435754179954529
+  },
+  "best_by_accuracy": {
+    "name": "Transformer_Pretrained",
+    "accuracy": 0.8435754179954529
+  }
+}
